@@ -1,2 +1,5 @@
-print("Welcome to OrderFlow!")
-print("Python environment is working.")
+from database import test_connection
+
+print("Starting OrderFlow...")
+
+test_connection()
